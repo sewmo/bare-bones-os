@@ -1,0 +1,4 @@
+build/
+/bare-bones-os
+*.iso
+isodir/boot/bare-bones-os
