@@ -3,11 +3,11 @@
 A minimal 32-bit x86 kernel that boots with GRUB and prints a message, in C and assembly.
 
 **Created:** September 2026  
-**Last changed:** September 2026
+**Last changed:** 16 September 2026
 
 ## About
 
-My first step into operating system development, following the [Bare Bones](https://wiki.osdev.org/Bare_Bones) tutorial from the OSDev Wiki.
+My first step into operating system development.
 
 | File | What it does |
 |---|---|
@@ -48,8 +48,6 @@ Press Enter at the GRUB menu. The kernel prints `Hello, Kernel!` and halts.
 
 - A newline on the last row moves the cursor off the screen, because only full lines wrap back to the top.
 
-## License
+## Credits
 
-No license, because most of the code comes from the tutorial.
-
-Code by [sewmo](https://github.com/sewmo). Claude wrote this README and set up the repository.
+Most of the code comes from the [Bare Bones](https://wiki.osdev.org/Bare_Bones) tutorial on the OSDev Wiki.
